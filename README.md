@@ -287,4 +287,34 @@ python cli.py --symbol BTCUSDT --side BUY --type LIMIT --quantity 0.001 --price 
 
 
 
+## Dependencies
+
+See `requirements.txt`:
+- **python-binance**: Official Binance API wrapper
+- **python-dotenv**: Environment variable management
+- **pydantic**: Data validation and settings
+- **requests**: HTTP library (dependency of binance library)
+- **pytest**: Testing framework
+
+## Running Tests
+
+Run the test suite with:
+
+```bash
+pytest test_trading.py -v
+```
+
+Other useful test commands:
+
+```bash
+# Run with short error tracebacks
+pytest test_trading.py --tb=short
+
+# Run only tests matching a keyword
+pytest test_trading.py -k "market"
+
+# Run a specific test class
+pytest test_trading.py::TestPlaceOrder -v
+```
+
 **Happy trading!**
